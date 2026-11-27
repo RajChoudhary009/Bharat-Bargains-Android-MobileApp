@@ -22,6 +22,9 @@ import CheckOutPage from './src/screens/CheckOutPage';
 import EditProfile from './src/screens/EditProfile';
 import SavedAddresses from './src/screens/SavedAddresses';
 import Wishlist from './src/screens/Wishlist';
+import SelectLanguage from './src/screens/SelectLanguage';
+import SavedCardAndWallet from './src/screens/SavedCardAndWallet';
+import TermsPolicies from './src/screens/TermsPolicies';
 
 // Tabs
 import HomePage from './src/tabs/HomePage';
@@ -122,6 +125,9 @@ const App = () => {
                         <Stack.Screen name="EditProfile" component={EditProfile} />
                         <Stack.Screen name="SavedAddresses" component={SavedAddresses} />
                         <Stack.Screen name="Wishlist" component={Wishlist} />
+                        <Stack.Screen name="SelectLanguage" component={SelectLanguage} />
+                        <Stack.Screen name="SavedCardAndWallet" component={SavedCardAndWallet} />
+                        <Stack.Screen name="TermsPolicies" component={TermsPolicies} />
                     </Stack.Navigator>
 
                 </NavigationContainer>

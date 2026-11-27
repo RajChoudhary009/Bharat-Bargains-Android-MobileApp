@@ -38,9 +38,9 @@ const SECTIONS = [
     title: 'Account Settings',
     items: [
       { icon: 'person-outline', label: 'Edit Profile', screen: 'EditProfile' },
-      { icon: 'card-outline', label: 'Saved Cards & Wallet', screen: null},
-      { icon: 'location-outline', label: 'Saved Addresses', screen: null },
-      { icon: 'language-outline', label: 'Select Language', screen: null },
+      { icon: 'card-outline', label: 'Saved Cards & Wallet', screen: 'SavedCardAndWallet'},
+      { icon: 'location-outline', label: 'Saved Addresses', screen: 'SavedAddresses' },
+      { icon: 'language-outline', label: 'Select Language', screen: 'SelectLanguage' },
       { icon: 'notifications-outline', label: 'Notification Settings', screen: null },
     ],
   },
@@ -58,7 +58,7 @@ const SECTIONS = [
   {
     title: 'Feedback & Information',
     items: [
-      { icon: 'document-text-outline', label: 'Terms, Policies and Licenses', screen: null },
+      { icon: 'document-text-outline', label: 'Terms, Policies and Licenses', screen: 'TermsPolicies' },
       { icon: 'help-circle-outline', label: 'Browse FAQs', screen: null },
     ],
   },
