@@ -59,7 +59,7 @@ const SECTIONS = [
     title: 'Feedback & Information',
     items: [
       { icon: 'document-text-outline', label: 'Terms, Policies and Licenses', screen: 'TermsPolicies' },
-      { icon: 'help-circle-outline', label: 'Browse FAQs', screen: null },
+      { icon: 'help-circle-outline', label: 'Browse FAQs', screen: 'BrowseFAQs' },
     ],
   },
 ];

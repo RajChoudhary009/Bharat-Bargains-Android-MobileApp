@@ -1,4 +1,3 @@
-// src/screens/BrowseFAQs.js
 import React, { useState, useMemo } from 'react';
 import {
   View,
@@ -62,60 +61,60 @@ const FAQS = [
     q: 'How do I cancel an order?',
     a: 'Go to Orders, select the order and tap Cancel. You can cancel only before the order is shipped. Prepaid orders are refunded to the original payment method.',
   },
-  {
-    id: 'p1',
-    cat: 'Payments',
-    q: 'Which payment methods do you accept?',
-    a: 'We accept UPI, debit and credit cards, net banking, wallets and Cash on Delivery on eligible orders.',
-  },
-  {
-    id: 'p2',
-    cat: 'Payments',
-    q: 'My money was deducted but the order was not placed. What should I do?',
-    a: 'Do not worry. If the order was not confirmed, the amount is usually refunded automatically within 5 to 7 working days. If it is not, contact support with your payment reference.',
-  },
-  {
-    id: 'p3',
-    cat: 'Payments',
-    q: 'Are my card details safe?',
-    a: 'Yes. Payments are processed through secure payment gateways. We do not store your full card number or CVV.',
-  },
-  {
-    id: 'r1',
-    cat: 'Returns',
-    q: 'What is the return policy?',
-    a: 'Most products can be returned within 7 days of delivery. The product must be unused, with tags, box and invoice. Some items such as innerwear cannot be returned.',
-  },
-  {
-    id: 'r2',
-    cat: 'Returns',
-    q: 'When will I get my refund?',
-    a: 'After the returned product is picked up and checked, the refund is sent in 5 to 7 working days to your original payment method.',
-  },
-  {
-    id: 'r3',
-    cat: 'Returns',
-    q: 'I received a damaged or wrong product. What now?',
-    a: 'Raise a return request within 48 hours of delivery and add clear photos of the product and the packaging. We will arrange a pickup and a replacement or refund.',
-  },
-  {
-    id: 'a1',
-    cat: 'Account',
-    q: 'How do I edit my profile?',
-    a: 'Go to Account, then Edit Profile. You can update your name, email, gender and date of birth. The mobile number cannot be changed.',
-  },
-  {
-    id: 'a2',
-    cat: 'Account',
-    q: 'How do I add or remove a saved address?',
-    a: 'Go to Account, then Saved Addresses. Use the add button for a new address, or open an existing address to edit or delete it.',
-  },
-  {
-    id: 'a3',
-    cat: 'Account',
-    q: 'How do I log out?',
-    a: 'Open the Account tab, scroll to the bottom and tap Log Out.',
-  },
+  // {
+  //   id: 'p1',
+  //   cat: 'Payments',
+  //   q: 'Which payment methods do you accept?',
+  //   a: 'We accept UPI, debit and credit cards, net banking, wallets and Cash on Delivery on eligible orders.',
+  // },
+  // {
+  //   id: 'p2',
+  //   cat: 'Payments',
+  //   q: 'My money was deducted but the order was not placed. What should I do?',
+  //   a: 'Do not worry. If the order was not confirmed, the amount is usually refunded automatically within 5 to 7 working days. If it is not, contact support with your payment reference.',
+  // },
+  // {
+  //   id: 'p3',
+  //   cat: 'Payments',
+  //   q: 'Are my card details safe?',
+  //   a: 'Yes. Payments are processed through secure payment gateways. We do not store your full card number or CVV.',
+  // },
+  // {
+  //   id: 'r1',
+  //   cat: 'Returns',
+  //   q: 'What is the return policy?',
+  //   a: 'Most products can be returned within 7 days of delivery. The product must be unused, with tags, box and invoice. Some items such as innerwear cannot be returned.',
+  // },
+  // {
+  //   id: 'r2',
+  //   cat: 'Returns',
+  //   q: 'When will I get my refund?',
+  //   a: 'After the returned product is picked up and checked, the refund is sent in 5 to 7 working days to your original payment method.',
+  // },
+  // {
+  //   id: 'r3',
+  //   cat: 'Returns',
+  //   q: 'I received a damaged or wrong product. What now?',
+  //   a: 'Raise a return request within 48 hours of delivery and add clear photos of the product and the packaging. We will arrange a pickup and a replacement or refund.',
+  // },
+  // {
+  //   id: 'a1',
+  //   cat: 'Account',
+  //   q: 'How do I edit my profile?',
+  //   a: 'Go to Account, then Edit Profile. You can update your name, email, gender and date of birth. The mobile number cannot be changed.',
+  // },
+  // {
+  //   id: 'a2',
+  //   cat: 'Account',
+  //   q: 'How do I add or remove a saved address?',
+  //   a: 'Go to Account, then Saved Addresses. Use the add button for a new address, or open an existing address to edit or delete it.',
+  // },
+  // {
+  //   id: 'a3',
+  //   cat: 'Account',
+  //   q: 'How do I log out?',
+  //   a: 'Open the Account tab, scroll to the bottom and tap Log Out.',
+  // },
 ];
 
 const BrowseFAQs = ({ navigation }) => {

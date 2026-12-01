@@ -25,6 +25,7 @@ import Wishlist from './src/screens/Wishlist';
 import SelectLanguage from './src/screens/SelectLanguage';
 import SavedCardAndWallet from './src/screens/SavedCardAndWallet';
 import TermsPolicies from './src/screens/TermsPolicies';
+import BrowseFAQs from './src/screens/BrowseFAQs';
 
 // Tabs
 import HomePage from './src/tabs/HomePage';
@@ -128,6 +129,7 @@ const App = () => {
                         <Stack.Screen name="SelectLanguage" component={SelectLanguage} />
                         <Stack.Screen name="SavedCardAndWallet" component={SavedCardAndWallet} />
                         <Stack.Screen name="TermsPolicies" component={TermsPolicies} />
+                        <Stack.Screen name="BrowseFAQs" component={BrowseFAQs} />
                     </Stack.Navigator>
 
                 </NavigationContainer>
